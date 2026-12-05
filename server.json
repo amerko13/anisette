@@ -1,6 +1,11 @@
 {
   "servers": [
     {
+      "name": "jkcoxson (Windows ADI)",
+      "address": "https://ani.jkcoxson.com",
+      "kind": 1
+    },
+    {
       "name": "amerko's server",
       "address": "https://amerko-anisette.onrender.com"
     }
