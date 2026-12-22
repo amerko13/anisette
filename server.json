@@ -12,6 +12,11 @@
     {
       "name": "lillq.me",
       "address": "https://anisette.lillq.me"
+    },
+    {
+      "name": "jkcoxson (MAC ADI)",
+      "address": "https://mac-ani.jkcoxsnon.com",
+      "kind": 1
     }
   ],
   "cache": "https://servers.sidestore.io/servers.json.hash"
