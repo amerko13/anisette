@@ -8,6 +8,10 @@
     {
       "name": "amerko's server",
       "address": "https://amerko-anisette.onrender.com"
+    },
+    {
+      "name": "lillq.me",
+      "address": "https://anisette.lillq.me"
     }
   ],
   "cache": "https://servers.sidestore.io/servers.json.hash"
